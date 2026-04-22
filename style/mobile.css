@@ -1,0 +1,29 @@
+@media screen and (max-width:576px) {
+
+    .nav-container,
+    .btn-primary {
+        display: none;
+    }
+
+    #menubar {
+        display: block;
+    }
+
+    .banner-section {
+        flex-direction: column-reverse;
+    }
+
+    .banner-title {
+        max-width: 360px;
+        margin: 10px auto;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        /* justify-content: space-around; */
+        /* margin: 20px 0; */
+        /* margin-top: 20px;
+    margin-bottom: 20px; */
+    }
+}
