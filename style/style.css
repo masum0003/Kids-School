@@ -452,14 +452,14 @@ main {
 /* Mobile Design */
 @media screen and (max-width:576px) {
 
-  .btn-primary {
-    display: none;
+  /* NAV */
+  nav {
+    justify-content: space-between;
+    margin: 10px;
   }
 
-  nav {
-    display: flex;
-    justify-content: space-between;
-    margin: 20px;
+  #nav-logo {
+    margin-left: 0;
   }
 
   .nav-container {
@@ -468,164 +468,164 @@ main {
 
   #menubar {
     display: block;
-    width: 50px;
-    /* SVG size control */
-    height: 30px;
+    width: 35px;
+    height: 35px;
     cursor: pointer;
-    margin-left: 20px;
   }
 
   #menubar:hover {
-    transform: scale(1.5);
+    transform: scale(1.2);
     transition: 0.3s;
   }
 
+  /* BANNER */
   .banner-section {
     flex-direction: column-reverse;
+    gap: 20px;
+    margin: 40px 0;
   }
 
   .banner-title {
-    font-size: 35px;
-    font-weight: 700;
-    margin: 10px auto;
+    font-size: 28px;
     text-align: center;
   }
 
   .banner-description {
-    font-size: 12px;
-    font-weight: 700;
-    padding: 30px;
-    margin: 5px 10px;
+    font-size: 14px;
+    text-align: center;
+    padding: 0 10px;
   }
 
   .banner-btn {
-    margin-left: 180px;
-    background-color: black;
-    color: white;
-    padding: 10px 15px;
-    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
   }
 
-  /* Main Section CSS */
+  .banner-image img {
+    width: 100%;
+  }
+
+  /* STANDARD */
+  .Standard {
+    padding: 0 15px;
+  }
+
   .standard-title {
-    font-size: 26px;
-    font-weight: 700;
+    font-size: 24px;
   }
 
   .standard-card {
-    grid-template-columns: repeat(1, 1fr);
-    gap: 30px;
-    margin: 50px auto;
-  }
-
-  .card-description {
-    font-size: 10px;
-    font-weight: 500;
-    margin: 15px auto;
+    grid-template-columns: 1fr;
+    margin: 30px 0;
   }
 
   .card {
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    margin-bottom: 10px;
+    padding: 40px 15px;
   }
 
+  .card-description {
+    font-size: 12px;
+  }
+
+  /* ICON */
   .fa-solid {
-    text-align: center;
-    justify-content: center;
-    font-size: 50px;
-    padding: 8px;
+    font-size: 25px;
+    padding: 10px;
+    width: 40px;
+    height: 40px;
   }
 
-  /* stories Mobile Device  */
+  /* STORIES */
   .stories {
-    margin: 0 auto;
-    padding-left: 40px;
-    padding-right: 40px;
+    padding: 20px;
   }
 
   .story-heading {
-    font-size: 26px;
-    font-weight: 700;
-    margin-bottom: 50px;
+    font-size: 24px;
+    margin-bottom: 30px;
   }
 
   .stoires-container {
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 1fr;
+  }
+
+  /* 👉 MAIN FIX (2টা card per row) */
+  .stories-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 15px;
   }
 
-  .stories-1 {
-    margin-bottom: 54px;
-    padding-bottom: 20px;
+  .s-card {
+    max-width: 100%;
   }
 
-  .story1-btn {
-    padding: 10px 20px;
-    margin-left: 10px;
-    font-size: 10px;
-  }
-
+  /* hidden card mobile এ show হবে */
   .s-hidden {
     display: block;
   }
 
-  .s-btn-container {
-    text-align: center;
-    margin-top: 50px;
-    margin-bottom: 60px;
-    padding-bottom: 60px;
+  .story-card-description {
+    padding: 15px;
+    font-size: 12px;
   }
 
+  .story-title {
+    font-size: 18px;
+  }
+
+  .story-description {
+    font-size: 13px;
+    padding-bottom: 30px;
+  }
+
+  .story1-btn {
+    font-size: 9px;
+    padding: 5px 10px;
+    margin-left: 10px;
+  }
+
+  /* BUTTON */
   .s-vall {
-    padding: 10px 35px;
+    padding: 10px 25px;
   }
 
-  /* Footer Section Mobile Device */
+  /* FOOTER */
   .footer {
-    padding: 80px 20px;
-    margin-top: -70px;
+    padding: 40px 15px;
+    margin-top: 0;
   }
 
   .footer-container {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    text-align: start;
-    gap: 40px;
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
 
-  .footer-2 {
-    margin: 10px;
+  .f1-title {
+    font-size: 24px;
   }
 
-  .f2-heading {
-    font-size: 34px;
-    font-weight: 700;
-    margin-bottom: 10px;
+  .f1-description {
+    font-size: 14px;
   }
 
-  .f2-description {
-    margin-top: 5px;
+  .f2-heading,
+  .f3-heading {
+    font-size: 22px;
   }
 
   .f2-des-container {
-    display: flex;
-    justify-content: start;
-    gap: 20px;
+    flex-direction: column;
+    gap: 5px;
   }
 
-  .f3-heading {
-    font-size: 34px;
-    margin-top: -10px;
-    margin-bottom: 20px;
-  }
-
-  .f3-imagees {
-    gap: 40px;
-    margin-top: 10px;
+  .f2-description {
+    font-size: 14px;
   }
 
   .f3-imagees img {
-    width: 60px;
-    height: 60px;
+    width: 40px;
+    height: 40px;
   }
 }
